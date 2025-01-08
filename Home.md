@@ -1,1 +1,7 @@
-Welcome to the gl02_qev wiki!
+Ceci est un fork du projet GL02_qev .
+Vous trouverez dans ce wiki : 
+* Un guide de démarrage utilisateur, illustrant les principales fonctions du logiciel
+* Un guide destiné aux développeurs qui auront à maintenir le code décrivant
+l’organisation du programme ainsi que ses pistes d’évolution à moyen terme.
+
+Voici le lien du document partagé contenant notre plan de tests effectué : 
