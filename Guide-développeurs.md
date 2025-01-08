@@ -4,5 +4,6 @@ Pistes d'évolution à moyen terme :
 * Réaliser une Web app afin de pouvoir accéder au programme sans l'installer sur son appareil
 * Permettre des limites règlementaires du nombre de questions variable
 
-Lors de la maintenance du projet veuillez appliquer les quelques ligne directrices suivantes : 
-* Si il y a un ajout d'un composant type structurant au sein des fichiers d'entrer, veiller a l'ajouter dans le fichier File.js
+Lors de la maintenance du projet, veuillez appliquer les quelques lignes directrices suivantes :
+* S'il y a un ajout d'un composant de type structurant au sein des fichiers d'entrée, veillez à l'ajouter dans le fichier File.js
+* Une fois les nouvelles fonctionnalités ajoutées au projet, veillez à compléter les fichiers de test unitaire présents dans le dossier specs
