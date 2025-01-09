@@ -6,6 +6,14 @@ Pistes d'évolution à moyen terme :
 * Pouvoir ajouter une limite de temps sur des questions ou un questionnaire
 * Pouvoir spécifier si le questionnaire est à points négatifs
 
-Lors de la maintenance du projet, veuillez appliquer les quelques lignes directrices suivantes :
-* S'il y a un ajout d'un composant de type structurant au sein des fichiers d'entrée, veillez à l'ajouter dans le fichier File.js
-* Une fois les nouvelles fonctionnalités ajoutées au projet, veillez à compléter les fichiers de test unitaire présents dans le dossier specs
+## Mises à jour
+
+* Vérifier régulièrement les mises à jour de dépendances
+* Planifier les migrations majeures
+* Maintenir la compatibilité descendante
+
+## Lignes directrices de maintenance
+
+* Pour tout nouveau composant structurant ajouté dans les fichiers d'entrée, l'enregistrer dans le fichier File.js
+* Après l'ajout de nouvelles fonctionnalités, compléter systématiquement les fichiers de tests unitaires dans le dossier specs
+* Documenter chaque modification structurelle dans la documentation technique
