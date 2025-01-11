@@ -1,0 +1,1 @@
+Développé par les équipes gl02_qev et GL_GOAT pour le Sealand Republic Youth Education Ministry (SRYEM)
