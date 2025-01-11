@@ -35,6 +35,8 @@ Guide pour les développeurs comprenant :
 
 Cette documentation est régulièrement mise à jour. Dernière révision : 11/01/2025
 
+Vous trouverez les pistes d'évolution dans le guide développeurs.
+
 ## 🤝 Contribuer 
 
 Nous encourageons les contributions ! Pour participer :
