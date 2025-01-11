@@ -6,8 +6,7 @@ Vous trouverez dans ce wiki :
 * Un guide destiné aux développeurs qui auront à maintenir le code décrivant
 l’organisation du programme ainsi que ses pistes d’évolution à moyen terme.
 
-Voici le lien du document partagé contenant notre plan de tests effectué : https://docs.google.com/document/d/1fT04ST-Wsmms8y9BZywdoVTbpVJVFMmOu9eju2trlnk/edit?usp=sharing
-
+Voici le lien du document partagé contenant notre plan de tests effectué : [Plan de Tests GL_GOAT](https://docs.google.com/document/d/1fT04ST-Wsmms8y9BZywdoVTbpVJVFMmOu9eju2trlnk/edit?usp=sharing)
 ## A propos du projet
 
 Le présent projet vise à développer un utilitaire en ligne de commande pour les gestionnaires et enseignants, afin de composer des tests au format GIFT à partir d’une banque de questions certifiée fournie par le SRYEM (Sealand Republic Youth Education Ministry).
